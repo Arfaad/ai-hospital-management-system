@@ -45,8 +45,8 @@ export default function RailNav() {
           <MenuIcon className="w-5 h-5" />
         </button>
         {expanded && (
-          <span className="ml-3 font-display font-bold text-lg text-ink whitespace-nowrap overflow-hidden">
-            AI HMS
+          <span className="ml-3 font-display font-bold text-base text-ink whitespace-nowrap overflow-hidden tracking-tight">
+            AI Hospital System
           </span>
         )}
       </div>

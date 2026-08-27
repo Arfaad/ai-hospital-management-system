@@ -41,7 +41,7 @@ export default function RegisterPage() {
       <div className="w-full max-w-lg">
         <div className="text-center mb-8">
           <h1 className="text-3xl font-display font-bold text-ink mb-2">Create Account</h1>
-          <p className="text-slate">Join AI HMS as a Patient</p>
+          <p className="text-slate">Join AI Hospital Management System as a Patient</p>
         </div>
         
         <Card>

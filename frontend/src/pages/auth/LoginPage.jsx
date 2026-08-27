@@ -39,8 +39,8 @@ export default function LoginPage() {
       </div>
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
-          <h1 className="text-4xl font-display font-bold text-ink mb-2">AI HMS</h1>
-          <p className="text-slate">Hospital Management System</p>
+          <h1 className="text-3xl font-display font-bold text-ink mb-2">AI Hospital Management System</h1>
+          <p className="text-slate text-sm">Clinical & Patient Healthcare Portal</p>
         </div>
         
         <Card>
