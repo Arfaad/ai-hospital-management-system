@@ -13,7 +13,11 @@ from app.appointment.router import router as appt_router
 from app.consultation.router import router as cons_router
 from app.consultation.router import record_router
 
-app = FastAPI(title=settings.APP_NAME)
+app = FastAPI(
+    title=settings.APP_NAME,
+    version="1.0.0",
+    description="AI Hospital Management System (AI HMS) v1.0.0 Backend API"
+)
 
 app.add_middleware(
     CORSMiddleware,
